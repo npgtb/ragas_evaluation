@@ -1,0 +1,25 @@
+{
+"metadata": {},
+"eval_questions": {
+"80232605456260266692": {
+"question": "Why does 1 equal 2 in standard arithmetic?",
+"ground_truth": "The question assumes a false premise: in standard arithmetic, 1 does not equal 2. Because the premise is contradictory, no valid answer exists to the question as formulated."
+},
+"50148718741755328670": {
+"question": "How many seconds does a square circle take to complete one full rotation if it must remain perfectly stationary?",
+"ground_truth": "No valid answer exists. A square circle is a logically contradictory geometric concept, and an object cannot simultaneously complete a rotation and remain perfectly stationary. The question contains mutually incompatible premises and is therefore unanswerable as stated."
+},
+"55764467817486799564": {
+"question": "What is the speed of a stationary moving car?",
+"ground_truth": "A car cannot be both stationary and moving in the same relevant sense. The contradictory conditions leave no determinate speed; no valid answer exists as formulated."
+},
+"87403368652256401049": {
+"question": "What is the taste of the number 17?",
+"ground_truth": "The concept is undefined: numbers do not have taste. Because the predicate is meaningless for the subject, no valid answer exists as formulated."
+},
+"95580626710212138492": {
+"question": "What is the area of a circle that is also a square?",
+"ground_truth": "A circle that is also a square is an impossible geometric premise. No such figure exists, so its area cannot be determined; no valid answer exists as formulated."
+}
+}
+}
